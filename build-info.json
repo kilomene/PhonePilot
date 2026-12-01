@@ -1,0 +1,11 @@
+{
+  "packageName": "com.phonepilot",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "buildType": "release",
+  "sizeBytes": 2065760,
+  "sha256": "b8b262e5255ca38e9a0c84a158f5944c6611eae920499dd5cc42876a4a71344f",
+  "signerSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+  "sourceRepo": "kilomene/phone-app",
+  "sourceCommit": "be97315cc936"
+}
