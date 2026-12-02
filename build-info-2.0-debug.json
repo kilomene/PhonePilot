@@ -1,0 +1,8 @@
+{
+  "packageName": "com.phonepilot",
+  "versionName": "2.0",
+  "versionCode": 2,
+  "buildType": "debug",
+  "sourceRepo": "kilomene/phone-app",
+  "sourceCommit": "cc17aa4705e56587b6c5485bcba7d8b048846e14"
+}
